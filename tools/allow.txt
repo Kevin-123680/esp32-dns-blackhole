@@ -1,0 +1,3 @@
+# 精确白名单: 一行一个域名, 只放行这个域名本身, 不影响其它子域.
+# 例: pagead2.googlesyndication.com
+# 改完执行 tools/update_rules.ps1 重新生成 data/rules.bin, 再烧录 rules 分区.

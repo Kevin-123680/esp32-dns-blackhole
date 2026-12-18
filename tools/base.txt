@@ -1,0 +1,23 @@
+# 自维护主域: 六大联盟的落点, 覆盖面比上游清单更稳
+# 上游清单更新慢的时候, 这几条兜住新增子域
+
+pangolin-sdk-toutiao.com
+pglstatp-toutiao.com
+ad.oceanengine.com
+gdt.qq.com
+e.qq.com
+adsmind.gdtimg.com
+adkwai.com
+kuaishouzt.com
+kwaizt.com
+cpro.baidu.com
+pos.baidu.com
+mobads.baidu.com
+tanx.com
+alimama.com
+mmstat.com
+adm.mi.com
+ad.mi.com
+api.ad.xiaomi.com
+tracking.miui.com
+log.kuaishou.com

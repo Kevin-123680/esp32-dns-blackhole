@@ -1,0 +1,9 @@
+# 4MB Flash 单 app + raw 规则分区 + LittleFS(预留给后续状态文件) + coredump
+# 不做固件 OTA: 固件直接 USB 重烧; 规则分区 mmap 只读, 不占 DRAM
+# Name,     Type, SubType, Offset,   Size
+nvs,        data, nvs,     0x9000,   0x5000
+otadata,    data, ota,     0xe000,   0x2000
+app0,       app,  ota_0,   0x10000,  0x160000
+rules,      data, 0x40,    0x170000, 0x250000
+spiffs,     data, spiffs,  0x3c0000, 0x30000
+coredump,   data, coredump,0x3f0000, 0x10000

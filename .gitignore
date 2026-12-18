@@ -1,0 +1,8 @@
+.pio
+build.log
+.vscode/
+verify/*.exe
+verify/*.o
+__pycache__/
+*.pyc
+data/rules.bin
