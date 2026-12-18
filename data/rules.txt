@@ -905,4 +905,5 @@ yumao.puata.info
 zeus.ad.xiaomi.com
 zhangyuyidong.cn
 zhihu-web-analytics.zhihu.com
-zjres-ad.kajicam.cn
+zjres-ad.kajicam.com
+zxid-m.mobileservice.cn
