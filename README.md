@@ -1,5 +1,7 @@
 # ESP32 DNS 黑洞
 
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
 基于 ESP32-WROOM-32 的局域网 DNS 过滤器。监听 UDP:53，命中广告/跟踪规则时直接返回黑洞地址，其余请求转发上游并缓存 A 记录；规则以哈希形式存放在 Flash raw 分区，通过内存映射查询，不占用 DRAM。
 
 ## 功能
@@ -186,3 +188,7 @@ gcc -std=gnu99 -O1 -Wall -Wextra -I verify\stub -I include -I src verify\test_dn
 - [docs/style.md](docs/style.md)：代码风格
 - [docs/CHANGELOG.md](docs/CHANGELOG.md)：变更记录
 - [docs/test-report.md](docs/test-report.md)：测试报告
+
+## 许可证
+
+本项目以 GNU 通用公共许可证第 3 版（[GPL-3.0](LICENSE)）发布。
