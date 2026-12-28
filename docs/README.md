@@ -1,5 +1,7 @@
 # 文档导航
 
+[中文](README.md) | [English (AI translated)](README_EN.md)
+
 ESP32-WROOM-32 局域网 DNS 广告黑洞。监听 UDP:53，只收同网段来源；规则为 Flash mmap 40-bit 哈希 + 精确放行表，命中回 `0.0.0.0` / `::` / 空 NOERROR，其余转发上游；A 记录做本地缓存；上游超时回 `SERVFAIL`；串口 NVS 配网。
 
 ## 一页纸数据流
